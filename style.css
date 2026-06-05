@@ -1159,3 +1159,13 @@ textarea:focus-visible {
         right: 20px;
     }
 }
+
+@media (max-width: 1024px) {
+    #intro {
+        display: none !important;
+    }
+    #main-site {
+        opacity: 1 !important;
+    }
+}
+

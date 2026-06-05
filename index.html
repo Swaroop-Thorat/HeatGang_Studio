@@ -86,6 +86,24 @@
 <body style="overflow: hidden;">
   <div id="intro">
   <video id="intro-video" autoplay muted playsinline aria-label="HeatGang Studio cinematic intro video"></video>
+  <script>
+    (function() {
+      if (window.innerWidth > 1024) {
+        var v = document.getElementById('intro-video');
+        var s = document.createElement('source');
+        s.src = 'assets/intro.mp4';
+        s.type = 'video/mp4';
+        v.appendChild(s);
+        v.load();
+      } else {
+        var intro = document.getElementById('intro');
+        if (intro) intro.style.display = 'none';
+        var main = document.getElementById('main-site');
+        if (main) main.style.opacity = '1';
+        document.body.style.overflow = '';
+      }
+    })();
+  </script>
 </div>
 
 <div id="main-site">
@@ -100,6 +118,18 @@
             <h1>We Don't Just Shoot. <br>We Build Brands.</h1>
             <h2>Cinematic visuals for businesses that mean business.</h2>
             <video id="bg-video" autoplay muted loop playsinline aria-label="Background ambiance video loop"></video>
+            <script>
+              (function() {
+                if (window.innerWidth <= 768) {
+                  var bg = document.getElementById('bg-video');
+                  var s = document.createElement('source');
+                  s.src = 'assets/backgroung.mp4';
+                  s.type = 'video/mp4';
+                  bg.appendChild(s);
+                  bg.load();
+                }
+              })();
+            </script>
         </section>
         <section id="section2">
           <div class="left animate">
