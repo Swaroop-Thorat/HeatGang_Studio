@@ -297,7 +297,7 @@ function revealSite() {
     
     setTimeout(() => {
         if (intro) intro.style.display = 'none';
-        site.style.display = 'block';
+        document.body.style.overflow = '';
 
         setTimeout(() => {
             site.style.opacity = '1';
@@ -311,7 +311,7 @@ function revealSite() {
 if (window.innerWidth <= 1024) {
     
     if (intro) intro.style.display = 'none';
-    site.style.display = 'block';
+    document.body.style.overflow = '';
     site.style.opacity = '1';
     if (video) video.remove(); 
 

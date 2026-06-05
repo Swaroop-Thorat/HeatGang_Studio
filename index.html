@@ -23,7 +23,8 @@
 
     <link rel="preload" href="assets/intro.mp4" as="video" type="video/mp4" media="(min-width: 1025px)">
     <link rel="preload" href="assets/backgroung.mp4" as="video" type="video/mp4" media="(max-width: 768px)">
-    <link rel="preload" href="assets/background.jpg" as="image" media="(min-width: 769px)">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preload" href="assets/background.webp" as="image" media="(min-width: 769px)">
     
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
@@ -82,14 +83,14 @@
     }
     </script>
 </head>
-<body>
+<body style="overflow: hidden;">
   <div id="intro">
   <video id="intro-video" autoplay muted playsinline aria-label="HeatGang Studio cinematic intro video">
     <source src="assets/intro.mp4" type="video/mp4">
   </video>
 </div>
 
-<div id="main-site" style="display:none;">
+<div id="main-site">
   
   <div id="pointer"></div>
     <nav>
