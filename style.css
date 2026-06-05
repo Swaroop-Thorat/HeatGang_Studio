@@ -5,29 +5,30 @@
 }
 @font-face {
   font-family: 'MagicsFlavor';
-  src: url('fonts/Magics Flavor.ttf');
+  src: url('fonts/Magics Flavor.woff2') format('woff2');
   font-display: swap;
 }
 @font-face {
   font-family: 'butfont';
-  src: url('fonts/Simply Olive DEMO.ttf');
+  src: url('fonts/Simply Olive DEMO.woff2') format('woff2');
   font-display: swap;
 }
 @font-face {
   font-family: 'font';
-  src: url('fonts/KGPerfectPenmanship.otf');
+  src: url('fonts/KGPerfectPenmanship.woff2') format('woff2');
   font-display: swap;
 }
 @font-face {
   font-family: 'intro';
-  src: url('fonts/Boa Construktor.ttf');
+  src: url('fonts/Boa Construktor.woff2') format('woff2');
   font-display: swap;
 }
 @font-face {
   font-family: 'super';
-  src: url('fonts/Super Warming.ttf');
+  src: url('fonts/Super Warming.woff2') format('woff2');
   font-display: swap;
 }
+
 
 .fa-youtube {
   color: #FF0000; 

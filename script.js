@@ -283,6 +283,15 @@ window.addEventListener('touchmove', (e) => {
     }
 }, { passive: true });
 
+const bgVideo = document.getElementById('bg-video');
+if (bgVideo && window.innerWidth <= 768) {
+    const bgSource = document.createElement('source');
+    bgSource.src = 'assets/backgroung.mp4';
+    bgSource.type = 'video/mp4';
+    bgVideo.appendChild(bgSource);
+    bgVideo.load();
+}
+
 const video = document.getElementById('intro-video');
 const intro = document.getElementById('intro');
 const site = document.getElementById('main-site');
@@ -301,7 +310,6 @@ function revealSite() {
 
         setTimeout(() => {
             site.style.opacity = '1';
-
             initLocomotiveScroll();
         }, 50);
         
@@ -309,7 +317,6 @@ function revealSite() {
 }
 
 if (window.innerWidth <= 1024) {
-    
     if (intro) intro.style.display = 'none';
     document.body.style.overflow = '';
     site.style.opacity = '1';
@@ -317,11 +324,14 @@ if (window.innerWidth <= 1024) {
 
     initLocomotiveScroll();
 } else {
-    
     if (video) {
+        const source = document.createElement('source');
+        source.src = 'assets/intro.mp4';
+        source.type = 'video/mp4';
+        video.appendChild(source);
+        video.load();
         
         const fallbackTimer = setTimeout(() => {
-            console.log('Intro video fallback triggered');
             revealSite();
         }, 6000);
         
@@ -331,8 +341,6 @@ if (window.innerWidth <= 1024) {
         });
 
         video.play().catch(error => {
-            console.log('Video play failed or was blocked:', error);
-            
             setTimeout(() => {
                 clearTimeout(fallbackTimer);
                 revealSite();
